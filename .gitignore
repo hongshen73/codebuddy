@@ -1,0 +1,6 @@
+# 官方可重新下载的插件和技能市场缓存
+plugins/
+skills-marketplace/
+
+# 版本标记文件
+.skills-marketplace-version
